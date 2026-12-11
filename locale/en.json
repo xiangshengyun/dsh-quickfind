@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Find in conversation",
+    "description": "Ctrl+F searches the conversation transcript in place, with Enter and arrow-key navigation.",
+    "detail": "README.md"
+  }
+}

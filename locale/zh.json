@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "对话内查找",
+    "description": "按 Ctrl+F 在当前对话正文里直接搜关键词，回车或方向键切换命中。",
+    "detail": "README.md"
+  }
+}
