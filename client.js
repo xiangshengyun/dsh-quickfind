@@ -149,7 +149,7 @@ window.__ModuleLoader__.load({
     function open() {
       set({ open: true })
       wantFocus = true
-      if (state.query.trim() !== '') stale = true
+      if (state.query.trim() !== '') refresh()
     }
 
     function close() {
