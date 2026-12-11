@@ -14,6 +14,15 @@ whole page chrome.
 └───────────────────────────────────────────────┘
 ```
 
+## Where it helps
+
+**Desktop app only.** The web build runs in an ordinary browser tab, where the browser's
+own `Ctrl+F` already finds text in the conversation — installing this there just gives
+you a second, narrower find bar.
+
+The desktop app has no built-in find-in-page: `Ctrl+F` is unbound until this plugin is
+installed. That is the case this plugin exists for.
+
 ## Install
 
 Install from GitHub — no build step, no native dependency:

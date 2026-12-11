@@ -1,7 +1,7 @@
 {
   "name": "dsh-quickfind",
   "version": "0.1.0",
-  "description": "Ctrl+F find-in-conversation for DeepSeek Harness, with Enter and arrow-key navigation.",
+  "description": "Ctrl+F find-in-conversation for the DeepSeek Harness desktop app, with Enter and arrow-key navigation.",
   "keywords": [
     "dsh-plugin",
     "deepseek-harness",
